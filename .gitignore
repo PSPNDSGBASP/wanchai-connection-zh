@@ -2,4 +2,6 @@
 *.iso
 *.sfc
 *.smc
-*.md
+*.cue
+__pycache__/
+*.pyc

@@ -1,8 +1,8 @@
 中文翻譯內容 Credit
 ===================
 
-翻譯文字、中文字型（glyph）、IPS 補丁（WanChai_Connection_ZH-TW_*.ips）
-以及打補丁工具（tools/ips_tool.py）：
+翻譯文字、中文字型（glyph）以及 xdelta（VCDIFF）漢化補丁
+（WanChai.Connection.HK-TC-Full.Disc.{A,B}.xdelta）：
 
     作者 / Author: Ashley Yan
     授權 / License: CC BY-NC-SA 4.0

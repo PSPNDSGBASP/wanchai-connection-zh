@@ -3,5 +3,6 @@
 *.sfc
 *.smc
 *.cue
+*.xdelta
 __pycache__/
 *.pyc

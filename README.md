@@ -24,7 +24,7 @@ SEGA 發行／Micronet 開發，商品編號 GS-9007）
 | 碟 | 補丁檔 | 大小 |
 |---|---|---|
 | Disc A | `WanChai.Connection.HK-TC-Full.Disc.A.xdelta` | 150,313,446 bytes |
-| Disc B | `WanChai.Connection.HK-TC-Full.Disc.B.xdelta` | 161,413,395 bytes |
+| Disc B | `WanChai.Connection.HK-TC-Full.Disc.B.3A.3C.xdelta` | 161,413,395 bytes |
 
 ### 補丁校驗（SHA-256）
 
@@ -88,7 +88,7 @@ xdelta3 -d -f "WanChai Connection (Japan) (Disc A).bin" \
 
 # Disc B
 xdelta3 -d -f "WanChai Connection (Japan) (Disc B) (3A, 3C).bin" \
-        "WanChai.Connection.HK-TC-Full.Disc.B.xdelta" \
+        "WanChai.Connection.HK-TC-Full.Disc.B.3A.3C.xdelta" \
         "WanChai Connection (HK-TC-Full) (Disc B).bin"
 ```
 
@@ -108,6 +108,9 @@ node index.js patch "原版.bin" "WanChai.Connection.HK-TC-Full.Disc.A.xdelta"
 
 - **Disc A 補丁只可以用喺 Disc A，Disc B 補丁只可以用喺 Disc B。**
 - 唔可以用已 patch 過嘅 ROM 做 base。
+- GitHub 會把檔名入面嘅括號／逗號轉成 `.`，所以 Release 上面
+  `WanChai.Connection.HK-TC-Full.Disc.B.(3A, 3C).xdelta` 顯示為
+  `WanChai.Connection.HK-TC-Full.Disc.B.3A.3C.xdelta`（內容一模一樣）。
 - 補丁係整碟級改寫，輸出嘅 `.bin` 同原版 **唔同大小** 嘅話唔好驚，
   正常情況下應與原版同 size。
 - 補丁只改寫有漢化嘅部分，其餘區域保持原版不變。

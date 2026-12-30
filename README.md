@@ -32,19 +32,16 @@ SEGA 發行／Micronet 開發，商品編號 GS-9007）
 
 ---
 
-## 2. 原版 ROM 校驗（一定要對得上先打補丁）
+## 2. 原版 ROM
 
 | | Disc A | Disc B |
 |---|---|---|
 | 檔名 | `WanChai Connection (Japan) (Disc A).bin` | `WanChai Connection (Japan) (Disc B).bin` |
-| 大小 | （待填） | （待填） |
-| MD5 | （待填） | （待填） |
-| SHA-1 | （待填） | （待填） |
+| 內容 | 正版日版第一碟 CD 影像 | 正版日版第二碟 CD 影像 |
 
-> Saturn 嘅 `.bin` 通常係 CD 影像（2048-byte sector），唔好同 emulator 內置
-> 嘅純 track 檔搞混。請用你自己 dump 出嚟嘅原版 `.bin`。
-
----
+> ⚠️ 請使用**自己 dump 出嚟嘅乾淨原版** `.bin`。
+> 唔好用 emulator 內置嘅 track 檔、亦唔好用已 patch 過嘅檔案做 base，
+> 否則補丁會對唔上 offset，patch 會壞或者出亂碼。
 
 ## 3. 點打補丁
 
